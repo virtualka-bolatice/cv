@@ -39,28 +39,28 @@ export const projects = [
     status: 'Portfolio imagery to be added',
   },
   {
-    id: 'vector', number: '03', category: 'VECTOR STYLING · EXPLORATION',
-    title: 'Custom Vector Map Styling',
-    description: 'Exploring modern vector cartography: thoughtful typography, restrained color palettes and zoom-dependent hierarchy.',
-    tags: ['MapLibre / GL JS', 'MapTiler Cloud', 'Typography'],
-    period: 'LEARNING / PROTOTYPING',
-    challenge: 'Develop practical familiarity with the GL JS style specification and modern vector-tile map design.',
-    approach: 'Planned study of type scales, feature generalization, layer ordering and zoom-dependent styling. This is a work-in-progress slot, not a completed project.',
-    tools: 'MapLibre / GL JS style specification and MapTiler Cloud. A custom style screenshot and live map link will be added after the prototype is ready.',
-    status: 'Prototype in preparation',
+    id: 'surveying', number: '03', category: 'SURVEYING · SPATIAL DATA',
+    title: 'Surveying & Spatial Data Processing',
+    description: 'Point clouds, photogrammetry and digital technical maps turned into accurate, practical deliverables.',
+    tags: ['Laser Scanning', 'Photogrammetry', 'DTM', 'CAD'],
+    period: '2018 — 2026',
+    challenge: 'Turn raw measurements and 3D data into accurate technical deliverables, held to strict standards of precision.',
+    approach: 'Process laser scanning point clouds and photogrammetric data into digital technical maps, prepare passports and geometric plans, and digitize cadastral archives.',
+    tools: 'MicroStation, AutoCAD, Agisoft Metashape, PhotoModeler, Kokeš, Groma and GEUS. Advanced Excel templates automating GPS tracker data evaluation (2018).',
+    status: 'Studies and internships · VŠB–TU Ostrava, Cadastral Office Opava',
   },
 ] as const;
 
 export type PortfolioProject = (typeof projects)[number];
 
 export const experience = [
-  { date: 'AUG 2026 — OCT 2026', role: 'Vocational Subject Teacher', company: 'Secondary Technical School of Civil Engineering · Opava', detail: 'Taught geodesy, GIS, cartography, photogrammetry and CAD. Created visual learning materials that made spatial data and cartographic principles accessible.' },
-  { date: '2026', role: 'Independent Geodesy & Drone Mapping', company: 'Geodeťák / GeoDrona · Independent projects', detail: 'Spatial data processing, photogrammetry, laser scanning and digital technical maps (DTM), with a focus on technical precision and CAD deliverables.' },
-  { date: '2021 — 2026', role: 'Freelance 3D Terrain & Map Designer', company: 'Self-employed · International clients', detail: '5+ years of large-scale landscape design, heightmap modelling and visual elevation hierarchy. Client-led iterations and communication in English.' },
+  { date: 'AUG 2026 — OCT 2026', role: 'Vocational Subject Teacher', company: 'Secondary Technical School of Civil Engineering · Opava', detail: 'Taught cartography, GIS, photogrammetry, CAD and surveying practice. Created teaching materials and methodology for spatial data visualization and work in GIS software.' },
+  { date: '2026', role: 'Startup Concept · Geodesy & Drone Mapping', company: 'Geodeťák / GeoDrona · Not launched', detail: 'Early-stage idea for a platform connecting clients with geodetic and drone mapping services. Never launched — only the domains are registered.' },
+  { date: '2020 — PRESENT', role: 'Freelance 3D Terrain & Map Designer', company: 'Self-employed · International clients', detail: 'Large-scale landscape design, heightmap modelling and visual elevation hierarchy. Client-led iterations and communication in English; clients include Archaic.gg (2025).' },
 ];
 
 export const skillGroups = [
-  { title: 'Cartography & GIS', skills: ['QGIS', 'ArcGIS Pro', 'Leaflet.js', 'Vector & raster tiles', 'Generalization', 'MapLibre / GL JS'], learning: 'MapLibre / GL JS' },
-  { title: '3D & CAD', skills: ['WorldPainter', 'Photogrammetry', 'Laser scanning', 'AutoCAD', 'MicroStation', 'Agisoft Metashape'], learning: '' },
-  { title: 'Workflow & Dev', skills: ['Git', 'Linux', 'HTML / CSS / JS', 'AI-assisted workflows', 'Technical documentation'], learning: '' },
+  { title: 'Cartography & GIS', skills: ['QGIS', 'Leaflet.js', 'Web mapping', 'Vector / raster data', 'Topology validation', 'Generalization'], learning: '' },
+  { title: '3D & CAD', skills: ['WorldPainter', 'Agisoft Metashape', 'PhotoModeler', 'Laser scanning', 'AutoCAD', 'MicroStation'], learning: '' },
+  { title: 'Workflow & Dev', skills: ['Git', 'Linux', 'HTML / CSS / JS', 'Automation', 'AI-assisted workflow', 'MySQL / MongoDB'], learning: '' },
 ];
