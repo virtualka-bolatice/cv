@@ -1,3 +1,4 @@
+import { liveMapUrl } from "@/lib/portfolio";
 import { useState } from "react";
 import {
   ArrowUpRight,
@@ -91,6 +92,13 @@ export function ProjectShowcase() {
                 </div>
                 <div className="project-bottom">
                   <span>{project.period}</span>
+                  {project.id === "municipal" && (
+                    <Button asChild variant="outline" size="sm">
+                      <a href={liveMapUrl} target="_blank" rel="noopener">
+                        Live map <ArrowUpRight />
+                      </a>
+                    </Button>
+                  )}
                   <Button
                     variant="portfolio"
                     size="sm"
@@ -195,6 +203,13 @@ export function ProjectShowcase() {
                 <p>{selected.tools}</p>
               </div>
             </div>
+            {selected.id === "municipal" && (
+              <Button asChild size="sm">
+                <a href={liveMapUrl} target="_blank" rel="noopener">
+                  Open live map of Bolatice (orthophoto & local names) <ArrowUpRight />
+                </a>
+              </Button>
+            )}
             <div className="tags">
               {selected.tags.map((tag) => (
                 <span className="tag" key={tag}>
