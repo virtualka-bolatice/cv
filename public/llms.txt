@@ -1,0 +1,13 @@
+# Ing. Ondřej Nový — Cartographer & 3D Terrain Designer
+
+> Portfolio and CV of Ing. Ondřej Nový (Bolatice, Czech Republic). MSc in Geodesy & Cartography (VŠB–TU Ostrava, 2026). Web cartography, GIS, surveying and 3D terrain design.
+
+## Links
+- [Portfolio](/): projects, experience, skills, contact
+- [CV (PDF)](/media/Ondrej_Novy_CV.pdf)
+- [Live map of Bolatice & geodesy apps](https://mapa.geodetak.cz): current orthophoto, local and field names
+- [GitHub](https://github.com/virtualka-bolatice)
+- [LinkedIn](https://www.linkedin.com/in/ondrej-novy01/)
+
+## Contact
+- ondrej.novy01@gmail.com
