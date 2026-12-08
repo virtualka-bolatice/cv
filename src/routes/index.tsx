@@ -197,7 +197,12 @@ function Index() {
                 </a>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <a href={cv.url} download="Ondrej_Novy_CV.pdf" target="_blank" rel="noreferrer">
+                <a
+                  href={cv.url.replace(/^\//, "")}
+                  target="_blank"
+                  rel="noopener"
+                  type="application/pdf"
+                >
                   Download PDF CV <Download />
                 </a>
               </Button>
