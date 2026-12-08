@@ -18,10 +18,60 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ProjectShowcase } from "@/components/project-showcase";
-import { contact, experience, skillGroups } from "@/lib/portfolio";
+import { appsHubUrl, contact, experience, skillGroups } from "@/lib/portfolio";
 import aerial from "@/assets/bolatice-aerial.asset.json";
 import cv from "@/assets/cv.asset.json";
 import portrait from "@/assets/portrait.asset.json";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#person",
+      name: "Ondřej Nový",
+      honorificPrefix: "Ing.",
+      jobTitle: "Cartographer & 3D Terrain Designer",
+      email: "mailto:ondrej.novy01@gmail.com",
+      telephone: "+420773654801",
+      image: "/media/ondrej-novy.jpg",
+      address: { "@type": "PostalAddress", addressLocality: "Bolatice", addressCountry: "CZ" },
+      alumniOf: { "@type": "CollegeOrUniversity", name: "VŠB – Technical University of Ostrava" },
+      knowsLanguage: ["cs", "en"],
+      knowsAbout: [
+        "Cartography",
+        "GIS",
+        "QGIS",
+        "Leaflet.js",
+        "Web mapping",
+        "Geodesy",
+        "Photogrammetry",
+        "Laser scanning",
+        "3D terrain design",
+        "WorldPainter",
+      ],
+      sameAs: [
+        "https://github.com/virtualka-bolatice",
+        "https://www.linkedin.com/in/ondrej-novy01/",
+        "https://mapa.geodetak.cz",
+      ],
+    },
+    {
+      "@type": "ProfilePage",
+      name: "Ing. Ondřej Nový — Cartography Portfolio & CV",
+      inLanguage: "en",
+      mainEntity: { "@id": "#person" },
+    },
+    {
+      "@type": "CreativeWork",
+      name: "Interactive Municipal Map of Bolatice",
+      url: "https://mapa.geodetak.cz",
+      creator: { "@id": "#person" },
+      about: "Web GIS of Bolatice with current orthophoto, local and field names",
+      keywords: "QGIS, Leaflet.js, web map, orthophoto, Bolatice",
+    },
+  ],
+};
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -41,9 +91,29 @@ export const Route = createFileRoute("/")({
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
+      { property: "og:site_name", content: "Ondřej Nový — Portfolio" },
+      { property: "og:locale", content: "en_US" },
+      { property: "og:locale:alternate", content: "cs_CZ" },
+      { property: "og:image", content: "/media/ondrej-novy.jpg" },
+      { property: "og:image:alt", content: "Ing. Ondřej Nový, cartographer" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Ondřej Nový — Cartography Portfolio" },
+      {
+        name: "twitter:description",
+        content:
+          "Web cartography, GIS, surveying and 3D terrain design. Live map of Bolatice and CV.",
+      },
+      { name: "twitter:image", content: "/media/ondrej-novy.jpg" },
+      {
+        name: "keywords",
+        content:
+          "Ondřej Nový, kartograf, cartographer, GIS, QGIS, Leaflet, geodézie, geodesy, mapa Bolatice, ortofoto, WorldPainter, 3D terrain",
+      },
+      { name: "robots", content: "index, follow, max-image-preview:large" },
+      { name: "theme-color", content: "#0f172a" },
     ],
     links: [{ rel: "canonical", href: "/" }],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(jsonLd) }],
   }),
 });
 
@@ -85,6 +155,9 @@ function Index() {
                 {label}
               </a>
             ))}
+            <a href={appsHubUrl} target="_blank" rel="noopener">
+              Geodesy apps ↗
+            </a>
             <Button asChild variant="outline" size="sm">
               <a href="#contact">
                 Let’s connect <ArrowUpRight />
@@ -126,6 +199,11 @@ function Index() {
               <Button asChild variant="outline" size="lg">
                 <a href={cv.url} download="Ondrej_Novy_CV.pdf" target="_blank" rel="noreferrer">
                   Download PDF CV <Download />
+                </a>
+              </Button>
+              <Button asChild variant="outline" size="lg">
+                <a href={appsHubUrl} target="_blank" rel="noopener">
+                  Live map & geodesy apps <ArrowUpRight />
                 </a>
               </Button>
             </div>
