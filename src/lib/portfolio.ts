@@ -11,6 +11,9 @@ export const contact = {
   linkedin: "https://www.linkedin.com/in/ondrej-novy01/",
 };
 
+export const liveMapUrl = "https://mapa.geodetak.cz";
+export const appsHubUrl = "https://mapa.geodetak.cz";
+
 export const mapGallery = [
   { label: "Navigation & data", url: navigation.url },
   { label: "Categories & symbols", url: categories.url },
